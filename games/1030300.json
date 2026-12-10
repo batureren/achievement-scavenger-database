@@ -1,0 +1,609 @@
+{
+  "gameName": "Hollow Knight: Silksong",
+  "completion": {
+    "difficulty": 8,
+    "length": 6
+  },
+  "chapters": [
+    "Act 1",
+    "Act 2",
+    "Act 3",
+    "Ending",
+    "Sidequest (Wish)",
+    "Equipment",
+    "Story",
+    "Sidetrack",
+    "Win Condition"
+  ],
+  "links": [
+    {
+      "title": "100% Route and Guide",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3573435111"
+    },
+    {
+      "title": "Interactive Map (SPOILERS)",
+      "url": "https://scripterswar.com/silksong/map"
+    }
+  ],
+  "achievements": [
+    {
+      "apiname": "FIRST_TOOL",
+      "display_name": "Equipped",
+      "description": "Acquire your first Tool",
+      "chapter": "Equipment",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ALL_TOOLS",
+      "display_name": "Arsenal",
+      "description": "Acquire all Tools",
+      "chapter": "Equipment",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "FIRST_SILK_SKILL",
+      "display_name": "Bound",
+      "description": "Bind your first Silk Skill",
+      "chapter": "Equipment",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ALL_SILK_SKILLS",
+      "display_name": "Woven",
+      "description": "Bind all Silk Skills",
+      "chapter": "Equipment",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "FIRST_CREST",
+      "display_name": "Claimed",
+      "description": "Claim your first Crest",
+      "chapter": "Equipment",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ALL_CRESTS",
+      "display_name": "Consumed",
+      "description": "Claim all Crests",
+      "chapter": "Equipment",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "FIRST_MASK",
+      "display_name": "Protected",
+      "description": "Acquire 4 Mask Shards",
+      "chapter": "Equipment",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ALL_MASKS",
+      "display_name": "Masked",
+      "description": "Acquire all Mask Shards",
+      "chapter": "Equipment",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "FIRST_SILK_SPOOL",
+      "display_name": "Restored",
+      "description": "Acquire 2 Spool Fragments",
+      "chapter": "Equipment",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ALL_SILK_SPOOLS",
+      "display_name": "Extended",
+      "description": "Acquire all Spool Fragments",
+      "chapter": "Equipment",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ALL_SILK_HEARTS",
+      "display_name": "Regenerated",
+      "description": "Acquire all Silk Hearts",
+      "chapter": "Equipment",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ALL_MAPS",
+      "display_name": "Cartographer",
+      "description": "Acquire a map of each area",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "BELLWAYS_FULL",
+      "display_name": "Connected",
+      "description": "Open all of Pharloom's Bellways",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "BELLWAY_MELODY",
+      "display_name": "Bonded",
+      "description": "Learn the Beastling Call",
+      "chapter": "Story",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "TUBES_FULL",
+      "display_name": "Transported",
+      "description": "Open all of the Citadel's Ventrica Stations",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "JOURNAL_HALF",
+      "display_name": "Keen Hunter",
+      "description": "Grant Nuu's wish",
+      "chapter": "Sidequest (Wish)",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "JOURNAL_FULL",
+      "display_name": "True Hunter",
+      "description": "Receive the Hunter's Memento",
+      "chapter": "Sidequest (Wish)",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "FLEAS_HALF",
+      "display_name": "Flea Finder",
+      "description": "Rescue half of Pharloom's lost fleas",
+      "chapter": "Sidequest (Wish)",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "FLEAS_ALL",
+      "display_name": "Fleafriend",
+      "description": "Rescue all of Pharloom's lost fleas and receive their final gift",
+      "chapter": "Sidequest (Wish)",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_BELLBEAST",
+      "display_name": "Liberated",
+      "description": "Defeat the Bell Beast",
+      "chapter": "Act 1",
+      "hint": "Mosshome (Marrows) boss.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_LACE_1",
+      "display_name": "Pharloom's Welcome",
+      "description": "Defeat Lace in Deep Docks",
+      "chapter": "Act 1",
+      "hint": "If you arrive at the citadel and start Act 2 without fighting Lace in the Deep Docks, you'll miss this achievement.",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_SONG_GOLEM",
+      "display_name": "Servant",
+      "description": "Defeat Fourth Chorus",
+      "chapter": "Act 1",
+      "hint": "Far Fields boss.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_WIDOW",
+      "display_name": "Fanatic",
+      "description": "Defeat Widow",
+      "chapter": "Act 1",
+      "hint": "Bellhart boss.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_LAST_JUDGE_1",
+      "display_name": "Judge",
+      "description": "Defeat the Last Judge",
+      "chapter": "Act 1",
+      "hint": "WARNING: Killing this boss and entering the Citadel will start Act 2.\n\nBlasted Steps boss.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_COGWORK_DANCERS",
+      "display_name": "Last Dance",
+      "description": "Defeat the Cogwork Dancers",
+      "chapter": "Act 2",
+      "hint": "Citadel boss.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_TROBBIO",
+      "display_name": "Tragedian",
+      "description": "Defeat Trobbio",
+      "chapter": "Act 2",
+      "hint": "Citadel sub-area (Whispering) boss.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "DEFEATED_COGWORK_DANCERS"
+      ]
+    },
+    {
+      "apiname": "DEFEATED_LACE_2",
+      "display_name": "White Knight",
+      "description": "Defeat Lace in the Cradle",
+      "chapter": "Story",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "CITADEL_SONG"
+      ]
+    },
+    {
+      "apiname": "DEFEATED_PHANTOM_1",
+      "display_name": "Grey Ghost",
+      "description": "Defeat Phantom",
+      "chapter": "Act 1",
+      "hint": "WARNING: Killing this boss and entering the Citadel will start Act 2.\n\nTo start Act 2 you can either do the Last Judge or Phantom, hence why it's catalogued as an \"Act 1\" boss.\nTo reach them, you must enter Sinner's Road then go through Bilewater until reaching the area with the fog. Use the needolin with the white bugs so they can guide you on where to go.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_FIRST_SINNER",
+      "display_name": "Heretic",
+      "description": "Defeat First Sinner",
+      "chapter": "Act 2",
+      "hint": "Boss in The Slab.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_CORAL_KING",
+      "display_name": "Tyrant",
+      "description": "Defeat Crust King Khann",
+      "chapter": "Act 3",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_FLOWER_QUEEN",
+      "display_name": "Seed",
+      "description": "Defeat Nyleth",
+      "chapter": "Act 3",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_HUNTER_QUEEN",
+      "display_name": "Diva",
+      "description": "Defeat Skarrsinger Karmelita",
+      "chapter": "Act 3",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "DEFEATED_GREEN_PRINCE",
+      "display_name": "Lamenter",
+      "description": "Defeat the Clover Dancers",
+      "chapter": "Act 3",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "FIRST_WISH",
+      "display_name": "Granted",
+      "description": "Grant your first wish",
+      "chapter": "Sidequest (Wish)",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "GOURMAND_WISH",
+      "display_name": "Glutton",
+      "description": "Satiate the Grand Gourmand",
+      "chapter": "Sidequest (Wish)",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "SHAKRA_FINAL_QUEST",
+      "display_name": "Trail's End",
+      "description": "Grant Shakra's wish",
+      "chapter": "Sidequest (Wish)",
+      "hint": "Act 2",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "GARMOND_FINAL_QUEST",
+      "display_name": "Hero's Call",
+      "description": "Defeat Lost Garmond",
+      "chapter": "Sidequest (Wish)",
+      "hint": "Act 3",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "PINSTRESS_WISH",
+      "display_name": "Fatal Resolve",
+      "description": "Defeat Pinstress",
+      "chapter": "Sidequest (Wish)",
+      "hint": "Act 3",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "EVA_FINAL_QUEST",
+      "display_name": "Entwined",
+      "description": "Bind Eva",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "BELLHOME",
+      "display_name": "Resident",
+      "description": "Acquire your own Bellhome",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "CITADEL_SONG",
+      "display_name": "Harmonious",
+      "description": "Learn the Citadel's Threefold song",
+      "chapter": "Story",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "WHITE_FLOWER_GAINED",
+      "display_name": "Remembrance",
+      "description": "Claim the Everbloom from within a distant memory",
+      "chapter": "Act 3",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ENDING_A",
+      "display_name": "Weaver Queen",
+      "description": "Defeat Grand Mother Silk and bind her power",
+      "chapter": "Ending",
+      "hint": "Head to Grand Mother Silk and defeat her.\nYou can later load the save to get other ending.",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ENDING_C",
+      "display_name": "Snared Silk",
+      "description": "Defeat Grand Mother Silk and entrap her with the Soul Snare",
+      "chapter": "Ending",
+      "hint": "WARNING: This ending starts Act 3 and makes you unable to get Weaver Queen and Twisted Child. Because of that, they have been listed as \"required achievements\".",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "ENDING_A",
+        "ENDING_D"
+      ]
+    },
+    {
+      "apiname": "ENDING_D",
+      "display_name": "Twisted Child",
+      "description": "Defeat Grand Mother Silk while cursed",
+      "chapter": "Ending",
+      "hint": "Do the pollip hearts wish in Greyroot and get cursed with the Twisted Bud.\nOnce your crest changes, defeat Grand Mother Silk.",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ENDING_E",
+      "display_name": "Sister of the Void",
+      "description": "Defeat Lost Lace and free Pharloom",
+      "chapter": "Act 3",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "HERALD_WISH",
+      "display_name": "Passing of the Age",
+      "description": "Grant the Herald's wish and finish the game",
+      "chapter": "Act 3",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "COMPLETION",
+      "display_name": "Completion",
+      "description": "Achieve 100% game completion and finish the game",
+      "chapter": "Win Condition",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "SPEEDRUN_1",
+      "display_name": "Speedrunner",
+      "description": "Complete the game in under 5 hours",
+      "chapter": "Win Condition",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "SPEED_COMPLETION",
+      "display_name": "Speed Completion",
+      "description": "Achieve 100% game completion and finish the game in under 30 hours",
+      "chapter": "Win Condition",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "STEEL_SOUL",
+      "display_name": "Steel Soul",
+      "description": "Finish the game in Steel Soul mode",
+      "chapter": "Win Condition",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "STEEL_SOUL_FULL",
+      "display_name": "Steel Heart",
+      "description": "Achieve 100% game completion and finish the game in Steel Soul mode",
+      "chapter": "Win Condition",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    }
+  ]
+}
