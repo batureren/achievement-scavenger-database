@@ -3,7 +3,7 @@
   "completion": {
     "difficulty": 6,
     "length": 7,
-    "hours": 60
+    "hours": 70
   },
   "chapters": [
     "Win Condition",
@@ -15,7 +15,16 @@
     "Act III",
     "Completionist"
   ],
-  "links": [],
+  "links": [
+    {
+      "title": "Hidden achievements + guiide",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780183045"
+    },
+    {
+      "title": "Word Search",
+      "url": "https://nfd.moe/pronounpalace/"
+    }
+  ],
   "achievements": [
     {
       "apiname": "beat_clearance_0",
@@ -959,6 +968,175 @@
       "description": "Beat the game with an unused Party Ration.",
       "chapter": "Sidetrack",
       "hint": "Randomly get the Party Ration spell in a run and after grabbing it, finish the game without ever using it to get the achievement.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "unlock_cryptologist",
+      "display_name": "Literary High",
+      "description": "Beat the game on Black Clearance in a non-daily run.",
+      "chapter": "Win Condition",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "beat_clearance_1"
+      ]
+    },
+    {
+      "apiname": "cryptologist_completion",
+      "display_name": "Kafkaesque",
+      "description": "Beat the game as the Cryptologist on Red Clearance in a non-daily run.",
+      "chapter": "Red Clearance",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "pain_dispenser",
+      "display_name": "Pain Dispenser",
+      "description": "Beat the game as the Cryptologist in a non-daily run.",
+      "chapter": "Win Condition",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "unlock_cryptologist"
+      ]
+    },
+    {
+      "apiname": "centennial_bulb",
+      "display_name": "Centennial Bulb",
+      "description": "Beat the game as the Cryptologist on Cerulean Clearance in a non-daily run.",
+      "chapter": "Cerulean Clearance",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "esp_blocker",
+      "display_name": "ESP Blocker",
+      "description": "Spell a word with 4+ unique types of wildcard.",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "dirty_bomb",
+      "display_name": "Dirty Bomb",
+      "description": "Kill an enemy with #@$%.",
+      "chapter": "Sidetrack",
+      "hint": "Use a slur or an insult to finish an enemy (have this word be the hit that kills them)",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "trialware",
+      "display_name": "Trialware",
+      "description": "Obtain Trialware.",
+      "chapter": "Sidetrack",
+      "hint": "Can randomly appear in the screen where you choose spells. Just grab it on sight, looks like a rubiks cube.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ten_horse_brush",
+      "display_name": "10-Horse Brush",
+      "description": "Submit a compound word with a useless hole.",
+      "chapter": "Sidetrack",
+      "hint": "Compound: something made of two or more combined parts\nExample: waterbed, jetski, raincoat\n\nThe achievement basically asks you to put a hole in the middle like \"water - bed\" or \"rain - coat\".",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "slaptag",
+      "display_name": "Slaptag",
+      "description": "Have only gunk on the board.",
+      "chapter": "Sidetrack",
+      "hint": "Get Act 1's Milkworm or a Gunk inflicting spell with Lexicographer. Have some Gunk applied to the board and then remove the non-gunk tiles with the Lexicographer's passive spell.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "plastivore",
+      "display_name": "Plastivore",
+      "description": "Beat the game with an average word length of 7+.",
+      "chapter": "Sidetrack",
+      "hint": "It requires an average of 7 letters+ per word. You can always check your current average after each boss.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "melange",
+      "display_name": "Melange",
+      "description": "Spell a 15+ letter word.",
+      "chapter": "Sidetrack",
+      "hint": "I originally thought I had to make a word with 15 out of the 16 letters in the board, but you can use trigrams, bigrams and whatnot to make a 15+ letter word. I got it by fighting Paradigm in Act 3 and doing the word \"tempestuousness\" with \"est\" and \"ous\" that I got from bombs + a wildcard to make a letter I was missing.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "domino",
+      "display_name": "Domino",
+      "description": "Spell a word with a 9 pip dice.",
+      "chapter": "Sidetrack",
+      "hint": "You can get dice tiles either from the miniboss Omelas or spells. When you get one with 9 pips, use it to get the achievement.\nIf you take Omelas's approach, t's more common in harder clearences. Omelas is Present in Act 1 only.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "polteroid",
+      "display_name": "Polteroid",
+      "description": "Spell a 6+ letter anagram.",
+      "chapter": "Act III",
+      "hint": "While fighting Chimera in Act 3, have the ghost word use the same letters as the normal word.\nI got this by typing \"literal\" and having the ghost word be \"tallier\".",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "nuclear_football",
+      "display_name": "Nuclear Football",
+      "description": "Spell a word with 8+ rad tiles.",
+      "chapter": "Act I",
+      "hint": "In Act 2, while fighting the Big Sister boss, use 8 rad tiles to form a word.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "tilde",
+      "display_name": "Tilde",
+      "description": "TILDE_ACHIEVEMENT_DESCRIPTION",
+      "chapter": "Sidetrack",
+      "hint": "Find and defeat Stickbug. She has a 1 in 13 chance to spawn, replacing an enemy on either 1-3, 2-2, or 3-1. ",
       "is_missable": false,
       "is_spoiler": false,
       "video_url": "",
