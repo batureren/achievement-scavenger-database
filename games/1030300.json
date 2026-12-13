@@ -2,7 +2,8 @@
   "gameName": "Hollow Knight: Silksong",
   "completion": {
     "difficulty": 8,
-    "length": 6
+    "length": 6,
+    "hours": 70
   },
   "chapters": [
     "Act 1",
@@ -600,6 +601,50 @@
       "description": "Achieve 100% game completion and finish the game in Steel Soul mode",
       "chapter": "Win Condition",
       "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "BAY_DEFEAT_BLUEBLOOD",
+      "display_name": "Marauder",
+      "description": "Defeat Captain Blueblood",
+      "chapter": "Story",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "BAY_DEFEAT_ANGEL",
+      "display_name": "Daughter of the Depths",
+      "description": "Defeat Plasmidia",
+      "chapter": "Act 2",
+      "hint": "Requires lifeblood bait (36 unique fish delivered)\nFound at the very bottom of the Drowned Depths, past the waterfalls.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "BAY_GET_SUB",
+      "display_name": "Voyager",
+      "description": "Acquire the Seaswimmer",
+      "chapter": "Story",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "BAY_GET_MEMENTO",
+      "display_name": "Angler",
+      "description": "Receive the Reeler's Memento",
+      "chapter": "Act 3",
+      "hint": "Acquire all fish in the game. A few fish are exclusive to Act 3.\nFor a full list of fish, head to the checklists sections of the achievement db.",
       "is_missable": false,
       "is_spoiler": false,
       "video_url": "",
