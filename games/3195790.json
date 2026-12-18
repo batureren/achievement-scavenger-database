@@ -383,6 +383,7 @@
     {
       "apiname": "ACH_LOSTPIER",
       "display_name": "The Day We Died",
+      "description": "Reach the Lost Pier.",
       "chapter": "Sidetrack",
       "hint": "In Endless Habitation, when the map loops, you will be in a new location which will grant you the achievement.",
       "is_missable": false,
@@ -393,6 +394,7 @@
     {
       "apiname": "ACH_TEETHKILL",
       "display_name": "Get Devoured",
+      "description": "[CENSORED]",
       "chapter": "Death",
       "hint": "Get killed by Teeth in Habitation Yellow.",
       "is_missable": false,
@@ -403,6 +405,7 @@
     {
       "apiname": "ACH_THINGKILL",
       "display_name": "The Thing In The Walls",
+      "description": "You let go.",
       "chapter": "Death",
       "hint": "In Delta Labs, get grabbed by a hand and let it kill you by taking you to their home.",
       "is_missable": false,
@@ -413,6 +416,7 @@
     {
       "apiname": "ACH_REVIVE",
       "display_name": "Reject Mortality",
+      "description": "Plucked from the periphery. Don't forget: it lies.",
       "chapter": "Death",
       "hint": "Use an extra live.",
       "is_missable": false,
@@ -489,6 +493,7 @@
     {
       "apiname": "ACH_LADDER",
       "display_name": "The Ladder",
+      "description": "What a Thrill.",
       "chapter": "Sidetrack",
       "hint": "In Campaign, finish The Ladder section. You know when this happens once you reach a ceiling and successfully (and safely) get off the ladder.\nTo get to The Ladder, you must use a Blink Eye in a broken vent on Delta Labs.",
       "is_missable": false,
@@ -543,6 +548,7 @@
     {
       "apiname": "ACH_RHOSACRIFICE",
       "display_name": "Delusions",
+      "description": "How could you?",
       "chapter": "Sidetrack",
       "hint": "Sacrifice a Grub to a Rho Altar.",
       "is_missable": false,
@@ -586,6 +592,7 @@
     {
       "apiname": "ACH_MARIONETTE",
       "display_name": "Dont Forget Me",
+      "description": "Love once lost, lives again?",
       "chapter": "Sidetrack",
       "hint": "Once you get to a more open area with chains, look outside the structure, towards the icey walls and try to find a cave to get a \"Marionette Blink Eye\". Once you reach a sort of break room with some big pipes along the wall, get on the catwalk above and use the Blink Eye in the little gap in the wall then return the eye to the Marionette.",
       "is_missable": false,
@@ -754,6 +761,72 @@
       "requires": [
         "ACH_NEST"
       ]
+    },
+    {
+      "apiname": "ACH_ERASER",
+      "display_name": "Mutually Assured",
+      "description": "Attempt to Activate the Eraser in Core.",
+      "chapter": "Progression",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ACH_RADSUIT",
+      "display_name": "Safety Measures",
+      "description": "Find the Radiation Suit in Core.",
+      "chapter": "Sidetrack",
+      "hint": "Found in the Core area.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "https://youtu.be/SeEL1cbaIOE",
+      "requires": []
+    },
+    {
+      "apiname": "ACH_GANTRYSTEAL",
+      "display_name": "Batteries Not Included",
+      "description": "Force the Gantry Turret to flee in Stress Test I or II",
+      "chapter": "Challenge",
+      "hint": "Found in the Core area.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ACH_BAGGRENADE",
+      "display_name": "Hot Pants",
+      "description": "Detonate a live grenade in your inventory.",
+      "chapter": "Challenge",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ACH_POWERIMBALANCE",
+      "display_name": "Power Imbalance",
+      "description": "Loop once in Endless Core with Pitons and Beans.",
+      "chapter": "Endless",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ACH_WOOLLYTAME",
+      "display_name": "Fuzzy Business",
+      "description": "Domesticate a Woolly Hopper.",
+      "chapter": "Challenge",
+      "hint": "Spawns in the frozen silos variation (more common from December 15 to January 15) in campaign/endless.\nIt will eat any item in your inventory but after eating 5 food, roaches or pills, it'll get domesticated.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
     }
   ]
 }
