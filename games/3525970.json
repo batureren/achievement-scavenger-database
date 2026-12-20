@@ -1,0 +1,691 @@
+{
+  "gameName": "Horripilant",
+  "chapters": [
+    "Materials",
+    "Dungeon",
+    "Rebirth",
+    "Familiars",
+    "Story",
+    "Miscellany"
+  ],
+  "links": [],
+  "achievements": [
+    {
+      "apiname": "COLLECT_WOOD",
+      "display_name": "Twig Collector",
+      "description": "Collect wood for the first time.",
+      "chapter": "Materials",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "COLLECT_ROCK",
+      "display_name": "Rock and Stone",
+      "description": "Collect rock for the first time.",
+      "chapter": "Materials",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "COLLECT_IRON",
+      "display_name": "Fancy Metal",
+      "description": "Collect iron for the first time.",
+      "chapter": "Materials",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "STORAGE_UPGRADE",
+      "display_name": "Greater Capacity",
+      "description": "Upgrade your storage for the first time.",
+      "chapter": "Materials",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "MAT_UPGRADE_LVL_UP",
+      "display_name": "Power in Numbers",
+      "description": "Level up an upgrade for the first time.",
+      "chapter": "Materials",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "PROD_1",
+      "display_name": "Production I",
+      "description": "Get a material's production up to 10/s.",
+      "chapter": "Materials",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "PROD_2",
+      "display_name": "Production II",
+      "description": "Get a material's production up to 1 000/s.",
+      "chapter": "Materials",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "PROD_3",
+      "display_name": "Production III",
+      "description": "Get a material's production up to 100 000/s.",
+      "chapter": "Materials",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "CLICK_1",
+      "display_name": "Click I",
+      "description": "Get a material's click up to 10 per click.",
+      "chapter": "Materials",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "CLICK_2",
+      "display_name": "Click II",
+      "description": "Get a material's click up to 250 per click.",
+      "chapter": "Materials",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "CLICK_3",
+      "display_name": " \tClick III",
+      "description": "Get a material's click up to 2 500 per click.",
+      "chapter": "Materials",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "EXTINGUISH_FIRE",
+      "display_name": "It's dark in here...",
+      "description": "Turn off the campfire for the first time.",
+      "chapter": "Miscellany",
+      "hint": "Requires 100 mean",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "MEET_GOD",
+      "display_name": "Meet god.",
+      "description": "Meet god for the first time.",
+      "chapter": "Story",
+      "hint": "Part of the guided tutorial.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "AMULET_GOD",
+      "display_name": "Nice try.",
+      "description": "God won't be defeated this easily.",
+      "chapter": "Miscellany",
+      "hint": "At the pit/hole, use the skull amulet.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "KILL_FIRST_ENEMY",
+      "display_name": "Self Defense",
+      "description": "Kill an enemy for the first time.",
+      "chapter": "Dungeon",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "KILL_1",
+      "display_name": "Blood Lust I",
+      "description": "Kill 100 enemies.",
+      "chapter": "Dungeon",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "KILL_2",
+      "display_name": "Blood Lust II",
+      "description": "Kill 1 000 enemies.",
+      "chapter": "Dungeon",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "KILL_3",
+      "display_name": "Blood Lust III",
+      "description": "Kill 25 000 enemies.",
+      "chapter": "Dungeon",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "KILL_4",
+      "display_name": "Blood Lust IV",
+      "description": "Kill 50 000 enemies.",
+      "chapter": "Dungeon",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "KILL_5",
+      "display_name": "Blood Lust V",
+      "description": "Kill 75 000 enemies.",
+      "chapter": "Dungeon",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "KILL_6",
+      "display_name": "Blood Lust VI",
+      "description": "Kill 100 000 enemies.",
+      "chapter": "Dungeon",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "KILL_ALL",
+      "display_name": "Full Bestiary",
+      "description": "Kill every enemy at least once.",
+      "chapter": "Dungeon",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "NO_DEATH_FLOOR_10",
+      "display_name": "Naturally Skilled",
+      "description": "Reach floor 10 without dying, giving up & without rebirth.",
+      "chapter": "Dungeon",
+      "hint": "Has to be done on a fresh save. Play it safe, if your hp gets close to half hp, leave, upgrade and come back. The goal is to stack levels, defense and damage to get to floor 10.\nUse \"loop current floor\" a lot, you'll get there. I also recommend starting from floor 1 every time to get the most boons. Good luck!",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "FIRST_REBIRTH",
+      "display_name": "Become Anew",
+      "description": "Rebirth for the first time.",
+      "chapter": "Rebirth",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "HEMALITH_1",
+      "display_name": "Bloody Power I",
+      "description": "Gain a total of 10 Hemalith.",
+      "chapter": "Rebirth",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "HEMALITH_2",
+      "display_name": "Bloody Power II",
+      "description": "Gain a total of 100 Hemalith.",
+      "chapter": "Rebirth",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "HEMALITH_3",
+      "display_name": "Bloody Power III",
+      "description": "Gain a total of 1 000 Hemalith.",
+      "chapter": "Rebirth",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "HEMALITH_4",
+      "display_name": "Bloody Power IV",
+      "description": "Gain a total of 5 000 Hemalith.",
+      "chapter": "Rebirth",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "HEMALITH_5",
+      "display_name": "Bloody Power V",
+      "description": "Gain a total of 10 000 Hemalith.",
+      "chapter": "Rebirth",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "MAX_SKILL",
+      "display_name": "Skill Expertise",
+      "description": "Max out a skill (that's not an unlockable).",
+      "chapter": "Rebirth",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "ALL_SKILLS",
+      "display_name": "Jack of All Trades",
+      "description": "Have at least one level of every skill.",
+      "chapter": "Rebirth",
+      "hint": "The achievement specifically requires you to have [at least one level] in every skill, meaning you don't have to max all skills, just obtain them.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "FIRST_FAMILIAR",
+      "display_name": "Oh, a friend!",
+      "description": "Get your first familiar.",
+      "chapter": "Familiars",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "IMPALE_FAMILIAR",
+      "display_name": "Oh... oh no...",
+      "description": "You did that by mistake, didn't you?",
+      "chapter": "Familiars",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "NURSE_FAMILIAR",
+      "display_name": "Caretaker",
+      "description": "Nurse a familiar back to full health.",
+      "chapter": "Familiars",
+      "hint": "In \"Another Plane\", there will be a room with a round gate in the wall (kinda like a sewer) and a nest in the ground. With your familiar injured, use the nest to heal them.\n\nThis achievement sadly won't work with the upgrades you get from the dungeon.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "MIRROR_WORLD"
+      ]
+    },
+    {
+      "apiname": "ALL_FAMILIARS",
+      "display_name": "Pet Sitter",
+      "description": "Get every familiar at least once.",
+      "chapter": "Familiars",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "KIA_FAMILIAR",
+      "display_name": "K.I.A",
+      "description": "Lose a familiar in battle.",
+      "chapter": "Familiars",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "FIRST_DEATH",
+      "display_name": "Dropped Meat",
+      "description": "Crawl out of battle and lose meat for the first time.",
+      "chapter": "Dungeon",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "CODE_1",
+      "display_name": "I hear crumbling...",
+      "description": "Hmm..",
+      "chapter": "Story",
+      "hint": "With the engraved stones in the mirror room, input the code you received in one of the earlier dungeon floors.\nYou get more engraved stones with more progress in the dungeon.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "CODE_2",
+      "display_name": "A gate opens...",
+      "description": "Where could it lead?",
+      "chapter": "Story",
+      "hint": "Input the code you got when entering the room in the achievement picture.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "SEE_CAVES"
+      ]
+    },
+    {
+      "apiname": "CODE_3",
+      "display_name": "Another gate..",
+      "description": "There's more to see.",
+      "chapter": "Story",
+      "hint": "Input the nex",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "CODE_2"
+      ]
+    },
+    {
+      "apiname": "CODE_4",
+      "display_name": "Yet another gate...",
+      "description": "I sense a presence.",
+      "chapter": "Story",
+      "hint": "Input the code you got from the ghost in \"No Longer in Limbo\"",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "FLOATER_KILL"
+      ]
+    },
+    {
+      "apiname": "CODE_5",
+      "display_name": "A door opens.",
+      "description": "This one leads up.",
+      "chapter": "Story",
+      "hint": "Input the code you obtained from \"Another Plane\".",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "MIRROR_WORLD"
+      ]
+    },
+    {
+      "apiname": "CODE_6",
+      "display_name": "Another opening...",
+      "description": "A relic of an older time.",
+      "chapter": "Story",
+      "hint": "Stop the water flow and extinguish the fire so the other plane has water and light\ngo to the main room of another place and grab the coin.\nafter that go back to normal plane and use the coin on the well upstairs (A door opens achievement)\nAfter a bit, symbols will show up; input those symbols.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "MIRROR_WORLD",
+        "CODE_5"
+      ]
+    },
+    {
+      "apiname": "CODE_7",
+      "display_name": "The Final Gate",
+      "description": "The last code is activated. Have you fulfilled both requirements?",
+      "chapter": "Story",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "STATUES_REPAIRED"
+      ]
+    },
+    {
+      "apiname": "SEE_CAVES",
+      "display_name": "A set of doors.",
+      "description": "Where to next?",
+      "chapter": "Story",
+      "hint": "Use the lamp and go to the doors with no eyes.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "CODE_1"
+      ]
+    },
+    {
+      "apiname": "ACTIVATE_LEVER",
+      "display_name": "Rusted Pipes",
+      "description": "Let the water flow anew.",
+      "chapter": "Story",
+      "hint": "You get the lever at floor 300.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "CODE_3",
+        "COLLECT_WOOD",
+        "COLLECT_ROCK",
+        "COLLECT_IRON"
+      ]
+    },
+    {
+      "apiname": "SPIDER_WEB",
+      "display_name": "Cold-blooded",
+      "description": "Go past the spider.",
+      "chapter": "Story",
+      "hint": "In the spider room, hold the click button to get rid of the cobwebs. When the spider gets too close, open the map and keep it on your screen for a bit. She'll retreat in that time. Afterwards just rinse and repeat.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "CODE_4"
+      ]
+    },
+    {
+      "apiname": "EYE_LEFT",
+      "display_name": "Slotted In",
+      "description": "Why is the room flashing?",
+      "chapter": "Story",
+      "hint": "In the room with the spider, use the first rounded gem in the eyes of the big mushroom creature.\n",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "SPIDER_WEB"
+      ]
+    },
+    {
+      "apiname": "EYE_RIGHT",
+      "display_name": "No longer blind.",
+      "description": "I've done this before.",
+      "chapter": "Story",
+      "hint": "In the room with the spider, use the second rounded gem in the eyes of the big mushroom creature.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "SPIDER_WEB"
+      ]
+    },
+    {
+      "apiname": "MIRROR_WORLD",
+      "display_name": "Another Plane",
+      "description": "This doesn't look like home.",
+      "chapter": "Story",
+      "hint": "Each eye in the spider room give a different pattern (shown in the table in front of the mushroom) on where to go in the map. Replicate the pattern (equipment equipment hole hole materials dungeon) then go through the sequence to get here.\n*Note: Be sure to click in the eye you want to see the pattern of! In this case it's the blue/purple gem.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "EYE_RIGHT"
+      ]
+    },
+    {
+      "apiname": "STATUES_REPAIRED",
+      "display_name": "The Angels Sing Again",
+      "description": "Seek their guidance.",
+      "chapter": "Story",
+      "hint": "One of the last puzzles you'll be able to finish as you'll need three items; Crowbar, Broken Wing and Torch. You'll need to reach floor 950 of the dungeon to complete this.\n- Crowbar: Obtained at Charon's door\n- Broken Wing: Late dungeon drop\n- Torch: Enter the door next to the well and use the rope in the bell to obtain the saw, enable water flow to another plane then head to the nest room in the other plane, use the saw on the door and then a shovel (obtained from floor 800~) to obtain a crank. Go back to the well in the normal plane, use the crank on the well as many times as you can, go back to another plane to the other side of the well, grab the metal rod in the bucket, enter the room with the eyes and put the two metal rods (one obtained from floor 950) on the pedestal, interact with it to create the torch then grab it.\nWith all those items, in the normal plane, interact with the coffins in the camp and use the crowbar in one of them, repair the bridge and give the angels the broken wing and the torch.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "CODE_2",
+        "CODE_3",
+        "CODE_6",
+        "MIRROR_WORLD"
+      ]
+    },
+    {
+      "apiname": "FLOATER_KILL",
+      "display_name": "No Longer in Limbo",
+      "description": "Respect its wishes.",
+      "chapter": "Story",
+      "hint": "obtain crowbar near charon\nobtain dynamite from barrel with crowbar\nuse rusted pipes water\nsacrifice familiar\nuse skull amulet on ghost",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "CODE_2",
+        "ACTIVATE_LEVER",
+        "IMPALE_FAMILIAR"
+      ]
+    },
+    {
+      "apiname": "FLOOR_1000",
+      "display_name": "Now what?",
+      "description": "Reach the 1000th floor.",
+      "chapter": "Story",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "OPEN_1000_DOOR",
+      "display_name": "The Final Passage",
+      "description": "Onward.",
+      "chapter": "Story",
+      "hint": "To open the final passage, you gotta reach floor 1000 without dying *and* finish the angel sing incantation.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "CODE_7",
+        "FLOOR_1000",
+        "STATUES_REPAIRED"
+      ]
+    },
+    {
+      "apiname": "MAKE_CHOICE",
+      "display_name": "Made your choice.",
+      "description": "Now live by it.",
+      "chapter": "Story",
+      "hint": "Ending.\nAchievement is not tied to the ending you choose and you can keep playing regardless of what you choose. You can choose the other one after getting the one you want.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": []
+    },
+    {
+      "apiname": "HEMALITH_MULT",
+      "display_name": "Blood Thirsty",
+      "description": "Exchange materials for a Hemalith boost.",
+      "chapter": "Miscellany",
+      "hint": "Repair the bridge at \"Another Gate\".",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "CODE_3",
+        "COLLECT_WOOD",
+        "COLLECT_ROCK",
+        "COLLECT_IRON"
+      ]
+    },
+    {
+      "apiname": "CURRENT_RUN_BOOST",
+      "display_name": "Temporary Boost",
+      "description": "Exchange Hemalith for temporary strength.",
+      "chapter": "Miscellany",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "MIRROR_WORLD"
+      ]
+    }
+  ]
+}
