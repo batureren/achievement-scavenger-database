@@ -1,0 +1,519 @@
+{
+  "gameName": "FINAL FANTASY VI",
+  "completion": {
+    "difficulty": 4,
+    "length": 8,
+    "hours": 44
+  },
+  "chapters": [
+    "Story",
+    "Sidetrack",
+    "Grinding"
+  ],
+  "links": [
+    {
+      "title": "100% Walkthrough ",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2762645480"
+    }
+  ],
+  "achievements": [
+    {
+      "apiname": "all_achievement",
+      "display_name": "Master of VI",
+      "description": "Earned all achievements.",
+      "chapter": "",
+      "hint": "",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "scenario_1",
+        "scenario_2",
+        "scenario_3",
+        "scenario_4",
+        "scenario_5",
+        "scenario_6",
+        "scenario_7",
+        "scenario_8",
+        "scenario_9",
+        "scenario_10",
+        "scenario_11",
+        "magicite_collect_15",
+        "magicite_collect_25",
+        "machinery_master",
+        "monk_master",
+        "samurai_master",
+        "gambler_master",
+        "blue_magic_master_20",
+        "wild_master_50",
+        "auction_battle",
+        "coliseum_champion",
+        "level_all_50",
+        "monster_hunt_100",
+        "monster_hunt_1000",
+        "monster_hunt_2000",
+        "picture_book_34",
+        "picture_book_173",
+        "picture_book_346",
+        "total_gil_10000",
+        "total_gil_100000",
+        "total_gil_500000",
+        "treasure_box_22",
+        "treasure_box_107",
+        "treasure_box_214",
+        "get_hidden_item",
+        "area_visit"
+      ],
+      "voids": []
+    },
+    {
+      "apiname": "scenario_1",
+      "display_name": "Mystifying Woman",
+      "description": "Encountered the frozen esper and awakened elsewhere.",
+      "chapter": "Story",
+      "hint": "Story achievement, Impossible to miss.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "scenario_2",
+      "display_name": "Prevailing Hope",
+      "description": "Met with Banon and decided to oppose the Empire.",
+      "chapter": "Story",
+      "hint": "Story achievement, Impossible to miss.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "scenario_3",
+      "display_name": "Defend the Esper",
+      "description": "Protected the frozen esper and ousted the Imperial troops.",
+      "chapter": "Story",
+      "hint": "Story achievement, Impossible to miss.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "scenario_4",
+      "display_name": "Imparted Power",
+      "description": "Encountered Ramuh and obtained his magicite.",
+      "chapter": "Story",
+      "hint": "Story achievement, Impossible to miss.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "scenario_5",
+      "display_name": "Taking Off",
+      "description": "Performed in the opera and obtained the airship.",
+      "chapter": "Story",
+      "hint": "Story achievement, Impossible to miss.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "scenario_6",
+      "display_name": "Steps Toward Peace",
+      "description": "Attended Emperor Gestahl's banquet and brokered peace.",
+      "chapter": "Story",
+      "hint": "Story achievement, Impossible to miss.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "scenario_7",
+      "display_name": "End of the World",
+      "description": "Witnessed the Warring Triad revive and destroy the world.",
+      "chapter": "Story",
+      "hint": "Story achievement, Impossible to miss.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "scenario_8",
+      "display_name": "Looking for Friends- Part 1",
+      "description": "Reunited with 1 ally.",
+      "chapter": "Story",
+      "hint": "Story achievement, Impossible to miss.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "scenario_9",
+      "display_name": "Looking for Friends- Part 2",
+      "description": "Reunited with 5 allies.",
+      "chapter": "Story",
+      "hint": "You can enter the final dungeon with just 3 other party members. Unsure if you can get the teammates post-game, but since this and part 3 are not *required*, I'm listing these as missable.",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "scenario_8"
+      ],
+      "voids": []
+    },
+    {
+      "apiname": "scenario_10",
+      "display_name": "Looking for Friends- Part 3",
+      "description": "Reunited with 10 allies.",
+      "chapter": "Story",
+      "hint": "You can enter the final dungeon with just 3 other party members. Unsure if you can get the teammates post-game, but since this and part 2 are not *required*, I'm listing these as missable.",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "scenario_8",
+        "scenario_9"
+      ],
+      "voids": []
+    },
+    {
+      "apiname": "scenario_11",
+      "display_name": "Breath of New Life",
+      "description": "Defeated Kefka and restored peace to the world.",
+      "chapter": "Story",
+      "hint": "Story achievement, Impossible to miss.",
+      "is_missable": false,
+      "is_spoiler": true,
+      "video_url": "",
+      "requires": [
+        "scenario_8"
+      ],
+      "voids": []
+    },
+    {
+      "apiname": "magicite_collect_15",
+      "display_name": "Magicite Collector",
+      "description": "Obtained 15 pieces of magicite.",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "magicite_collect_25",
+      "display_name": "Magicite Completionist",
+      "description": "Obtained all magicite.",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "auction_battle"
+      ],
+      "voids": []
+    },
+    {
+      "apiname": "machinery_master",
+      "display_name": "Master Mechanist",
+      "description": "Obtained all \"Tools\" commands.",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "scenario_7"
+      ],
+      "voids": []
+    },
+    {
+      "apiname": "monk_master",
+      "display_name": "Master Monk",
+      "description": "Acquired all \"Blitz\" commands.",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "scenario_7"
+      ],
+      "voids": []
+    },
+    {
+      "apiname": "samurai_master",
+      "display_name": "Master Samurai",
+      "description": "Acquired all \"Bushido\" commands.",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "scenario_7"
+      ],
+      "voids": []
+    },
+    {
+      "apiname": "gambler_master",
+      "display_name": "Master Gambler",
+      "description": "Got \"Joker's Death\" with the \"Slot\" command.",
+      "chapter": "Sidetrack",
+      "hint": "Probably *The* worst achievement in the entire game. You need to get a 777 in the slot.\nPeople claim it can be done with Auto mode but I never managed to get it after 20 hours of farming. Just pause the game and cheese it that way. It'll still take a lot of time to get it right, but it's the easiest way to do it, sadly.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "https://www.youtube.com/watch?v=H-FHtHMvbFQ",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "blue_magic_master_20",
+      "display_name": "Master Blue Mage",
+      "description": "Learned 20 enemy techniques.",
+      "chapter": "Sidetrack",
+      "hint": "Missable only in Kefka's tower. Make sure Strago is in the third party (Not slot 3!)",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "wild_master_50",
+      "display_name": "Master of the Wild",
+      "description": "Used the \"Leap\" command to learn 50 enemy techniques.",
+      "chapter": "Sidetrack",
+      "hint": "In the fields of Veldt, you'll find all the enemies you've encountered in the past.\nBring Gau here and use the Leap command to obtain 50 unique rages. Recommended to do this post flying continent, just before entering Kefka's Tower, but you can do it earlier if you really want to.",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "auction_battle",
+      "display_name": "Bidding Battle",
+      "description": "Won an item at auction.",
+      "chapter": "Sidetrack",
+      "hint": "Jidoor - Auction House",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "coliseum_champion",
+      "display_name": "Coliseum Champion",
+      "description": "Won 10 battles in the coliseum.",
+      "chapter": "Sidetrack",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [
+        "scenario_7"
+      ],
+      "voids": []
+    },
+    {
+      "apiname": "level_all_50",
+      "display_name": "Seasoned Hero",
+      "description": "Reached level 50 for all party members.",
+      "chapter": "Grinding",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "monster_hunt_100",
+      "display_name": "Apprentice Warrior",
+      "description": "Defeated 100 monsters.",
+      "chapter": "Grinding",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "monster_hunt_1000",
+      "display_name": "Experienced Warrior",
+      "description": "Defeated 1,000 monsters.",
+      "chapter": "Grinding",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "monster_hunt_2000",
+      "display_name": "Legendary Warrior",
+      "description": "Defeated 2,000 monsters.",
+      "chapter": "Grinding",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "picture_book_34",
+      "display_name": "Field Research- Basic",
+      "description": "Completed 10% of the Bestiary entries.",
+      "chapter": "Sidetrack",
+      "hint": "004, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 020, 027, 028, 029, 030, 031, Eukaryote/Specter/Darkside/Doberman (Needed for Gau later, no number entry), 032, 033, 034, 037, 038, 039, 266, 041, 042, 043, 044, 045, 046, 047, 048, 271, 050, 051, 052, 053, 055, 054, 273, 024, 059, 060, 066, 067, 068, 069, 070, 071, 072, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 092, 093, 073, 097, 088, 090, 091, 232, 094, 095, 096, 100, 102, 103, \n\n**First major point of no return: Flying Continent** however many of the mentioned entries's point of no return is finishing the area where you find em. Be sure to have entries 001-103, 112, 263-286 before proceeding.\n\nFloating continent onwards:\n104, 105, 112, 292, 106, 107, 108, 109, 110, 111, 113, 123, 124, 125, 136, 337, 338, 339, 340, 341, 342, 343, 344, 157, 208, 211, 212, 213, 214, 310, 311, 312, 205, 206, 207, 209, 210, 215, 313, 319, 320, \n\n**Final point of no return: Kefka's Tower**\nMake sure you have entries 001-328, 263-322, 324-326, 328 before proceeding.\n- Entry 238 is exclusive to the colosseum, recommend to obtain after finishing the game as it requires a Megaelixir, which can be found in one of the chests in Kefka's Tower.\n\nFor a quick overview, the following locations (and their items, chests, and monsters) are missable and/or one time only visits: Imperial Camp, Phantom Train, Serpent Trench, Magitek Factory, Magitek Research Facility, Floating Continent, Crumbling House (Tzen), Dreamscape.",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "picture_book_173",
+      "display_name": "Field Research- Advanced",
+      "description": "Completed 50% of the Bestiary entries.",
+      "chapter": "Sidetrack",
+      "hint": "004, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 020, 027, 028, 029, 030, 031, Eukaryote/Specter/Darkside/Doberman (Needed for Gau later, no number entry), 032, 033, 034, 037, 038, 039, 266, 041, 042, 043, 044, 045, 046, 047, 048, 271, 050, 051, 052, 053, 055, 054, 273, 024, 059, 060, 066, 067, 068, 069, 070, 071, 072, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 092, 093, 073, 097, 088, 090, 091, 232, 094, 095, 096, 100, 102, 103, \n\n**First major point of no return: Flying Continent** however many of the mentioned entries's point of no return is finishing the area where you find em. Be sure to have entries 001-103, 112, 263-286 before proceeding.\n\nFloating continent onwards:\n104, 105, 112, 292, 106, 107, 108, 109, 110, 111, 113, 123, 124, 125, 136, 337, 338, 339, 340, 341, 342, 343, 344, 157, 208, 211, 212, 213, 214, 310, 311, 312, 205, 206, 207, 209, 210, 215, 313, 319, 320, \n\n**Final point of no return: Kefka's Tower**\nMake sure you have entries 001-328, 263-322, 324-326, 328 before proceeding.\n- Entry 238 is exclusive to the colosseum, recommend to obtain after finishing the game as it requires a Megaelixir, which can be found in one of the chests in Kefka's Tower.\n\nFor a quick overview, the following locations (and their items, chests, and monsters) are missable and/or one time only visits: Imperial Camp, Phantom Train, Serpent Trench, Magitek Factory, Magitek Research Facility, Floating Continent, Crumbling House (Tzen), Dreamscape.",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "picture_book_346",
+      "display_name": "Field Research- Professional",
+      "description": "Completed 100% of the Bestiary entries.",
+      "chapter": "Sidetrack",
+      "hint": "004, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 020, 027, 028, 029, 030, 031, Eukaryote/Specter/Darkside/Doberman (Needed for Gau later, no number entry), 032, 033, 034, 037, 038, 039, 266, 041, 042, 043, 044, 045, 046, 047, 048, 271, 050, 051, 052, 053, 055, 054, 273, 024, 059, 060, 066, 067, 068, 069, 070, 071, 072, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 092, 093, 073, 097, 088, 090, 091, 232, 094, 095, 096, 100, 102, 103, \n\n**First major point of no return: Flying Continent** however many of the mentioned entries's point of no return is finishing the area where you find em. Be sure to have entries 001-103, 112, 263-286 before proceeding.\n\nFloating continent onwards:\n104, 105, 112, 292, 106, 107, 108, 109, 110, 111, 113, 123, 124, 125, 136, 337, 338, 339, 340, 341, 342, 343, 344, 157, 208, 211, 212, 213, 214, 310, 311, 312, 205, 206, 207, 209, 210, 215, 313, 319, 320, \n\n**Final point of no return: Kefka's Tower**\nMake sure you have entries 001-328, 263-322, 324-326, 328 before proceeding.\n- Entry 238 is exclusive to the colosseum, recommend to obtain after finishing the game as it requires a Megaelixir, which can be found in one of the chests in Kefka's Tower.\n\nFor a quick overview, the following locations (and their items, chests, and monsters) are missable and/or one time only visits: Imperial Camp, Phantom Train, Serpent Trench, Magitek Factory, Magitek Research Facility, Floating Continent, Crumbling House (Tzen), Dreamscape.",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "total_gil_10000",
+      "display_name": "Thrifty Spender",
+      "description": "Obtained 10,000 gil.",
+      "chapter": "Grinding",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "total_gil_100000",
+      "display_name": "Smart Saver",
+      "description": "Obtained 100,000 gil.",
+      "chapter": "Grinding",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "total_gil_500000",
+      "display_name": "Moneybags",
+      "description": "Obtained 500,000 gil.",
+      "chapter": "Grinding",
+      "hint": "",
+      "is_missable": false,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "treasure_box_22",
+      "display_name": "Rookie Treasure Hunter",
+      "description": "Collected treasure from 10% of the chests.",
+      "chapter": "Sidetrack",
+      "hint": "The following locations (and their items, chests, and monsters) are missable and/or one time only visits: Imperial Camp, Phantom Train, Serpent Trench, Magitek Factory, Magitek Research Facility, Floating Continent, Crumbling House (Tzen), Dreamscape",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "treasure_box_107",
+      "display_name": "Veteran Treasure Hunter",
+      "description": "Collected treasure from 50% of the chests.",
+      "chapter": "Sidetrack",
+      "hint": "The following locations (and their items, chests, and monsters) are missable and/or one time only visits: Imperial Camp, Phantom Train, Serpent Trench, Magitek Factory, Magitek Research Facility, Floating Continent, Crumbling House (Tzen), Dreamscape",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "treasure_box_214",
+      "display_name": "Legendary Treasure Hunter",
+      "description": "Collected treasure from 100% of the chests.",
+      "chapter": "Sidetrack",
+      "hint": "The following locations (and their items, chests, and monsters) are missable and/or one time only visits: Imperial Camp, Phantom Train, Serpent Trench, Magitek Factory, Magitek Research Facility, Floating Continent, Crumbling House (Tzen), Dreamscape\n\nFirst major point of no return: Flying Continent however many of the chests from the one time areas have the point of no return set as \"before finishing the area\"\nChests and item should all be clear except Figaro Castle (04/09 chests, 00/01 items), Narshe Mines (03/03 chests, 00/01 items) before the Flying Continent.\n\nSecond major point of no return: Kefka's Tower.\nYou should have all chests and items from every other location by this point.\n",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "get_hidden_item",
+      "display_name": "Item Detector",
+      "description": "Obtained all hidden items.",
+      "chapter": "Sidetrack",
+      "hint": "The following locations (and their items, chests, and monsters) are missable and/or one time only visits: Imperial Camp, Phantom Train, Serpent Trench, Magitek Factory, Magitek Research Facility, Floating Continent, Crumbling House (Tzen), Dreamscape\n\nFirst major point of no return: Flying Continent however many of the chests from the one time areas have the point of no return set as \"before finishing the area\"\nChests and item should all be clear except Figaro Castle (04/09 chests, 00/01 items), Narshe Mines (03/03 chests, 00/01 items) before the Flying Continent.\n\nSecond major point of no return: Kefka's Tower.\nYou should have all chests and items from every other location by this point.\n",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    },
+    {
+      "apiname": "area_visit",
+      "display_name": "Adventurous Wayfarer",
+      "description": "Traveled to all the map locations.",
+      "chapter": "Sidetrack",
+      "hint": "The following locations (and their items, chests, and monsters) are missable and/or one time only visits: Imperial Camp, Phantom Train, Serpent Trench, Magitek Factory, Magitek Research Facility, Floating Continent, Crumbling House (Tzen), Dreamscape\n\nFirst major point of no return: Flying Continent\nSecond major point of no return: Kefka's Tower.\n",
+      "is_missable": true,
+      "is_spoiler": false,
+      "video_url": "",
+      "requires": [],
+      "voids": []
+    }
+  ]
+}
